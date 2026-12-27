@@ -1,27 +1,19 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/CypherBinu/CypherPen/main/Cypherpen_logo.png" alt="CypherPen Logo" width="60%">
+  <img src="https://raw.githubusercontent.com/CypherBinu/CypherPen/main/Cypherpen_logo.png" alt="CypherPen Logo" width="70%">
 </p>
 
-<h1 align="center">Decepticon</h1>
-
-<h3 align="center">CypherPen AI — Advanced Autonomous Red Team Intelligence</h3>
+<h2 align="center">CypherPen AI — Advanced Autonomous Red Team Intelligence</h2>
 
 <p align="center">
-  <strong>Multi-agent penetration testing. Intelligent reconnaissance. Automated security insight.</strong>
+  <strong>Its demo version</strong>
 </p>
 
-<p align="center">
-  <a href="#project-vision">Project Vision</a> •
-  <a href="#capabilities">Capabilities</a> •
-  <a href="#responsible-use">Responsible Use</a> •
-  <a href="#roadmap">Roadmap</a>
-</p>
 
 ---
 
 ## Project Vision
 
-**Decepticon** is the autonomous red team engine of **CypherPen AI** — a next-generation security assessment platform designed to bring multiple specialized AI agents together for structured, intelligent penetration testing.
+ **CypherPen AI** — a next-generation security assessment platform designed to bring multiple specialized AI agents together for structured, intelligent penetration testing.
 
 The goal is to reduce repetitive security work by coordinating focused agents across reconnaissance, vulnerability discovery, attack-path analysis, validation, and reporting — while keeping human operators in control of critical decisions.
 
